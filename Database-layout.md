@@ -1,0 +1,1 @@
+![](https://243402.selcdn.ru/ij1.pw/storage/db.png)
